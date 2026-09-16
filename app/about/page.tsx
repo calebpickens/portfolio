@@ -87,7 +87,7 @@ export default function About() {
         {/* ── Photo — replace src with your real image path when ready ── */}
         <div className="relative aspect-[4/5] w-full rounded-2xl overflow-hidden shadow-md">
           <Image
-            src="https://placehold.co/480x600/C4CCD5/01200F"
+            src="/headshot-picture.jpg"
             alt="Caleb Pickens"
             fill
             className="object-cover"
