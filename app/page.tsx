@@ -1,11 +1,12 @@
 "use client";
 import { useTheme } from "next-themes";
 import { useEffect, useState } from "react";
-import Link from "next/link";
-import { projects } from "@/data/projects";
-import { personalInterests } from "@/data/personal";
-import ProjectCard from "@/components/ProjectCard";
-import PersonalCard from "@/components/PersonalCard";
+// TEMP: restore these imports along with the commented-out projects section below
+// import Link from "next/link";
+// import { projects } from "@/data/projects";
+// import { personalInterests } from "@/data/personal";
+// import ProjectCard from "@/components/ProjectCard";
+// import PersonalCard from "@/components/PersonalCard";
 import SocialLinks from "@/components/SocialLinks";
 
 const skills = ["Python", "C", "Java", "Next.js", "React", "TypeScript", "Teaching", "Git", "Linux"];
@@ -50,6 +51,20 @@ export default function Home() {
                     <h2 className="text-2xl font-bold mb-6">
                         {isWhimsical ? "What I'm Into" : "Featured Projects"}
                     </h2>
+                    <div className="bg-white border border-accent rounded-xl shadow-sm px-6 py-12 text-center transition-[border-color] duration-500">
+                        <p className="text-4xl mb-3" aria-hidden="true">
+                            🚧
+                        </p>
+                        <p className="text-lg font-semibold mb-1">
+                            Under Construction
+                        </p>
+                        <p className="text-secondary">
+                            {isWhimsical
+                                ? "Interests are coming soon. Check back later!"
+                                : "Projects are coming soon. Check back later!"}
+                        </p>
+                    </div>
+                    {/* TEMP: original highlights grid + CTA — restore when projects are ready
                     <div className="grid sm:grid-cols-2 gap-6">
                         {isWhimsical
                             ? personalInterests
@@ -79,6 +94,7 @@ export default function Home() {
                                 : "Explore All Projects →"}
                         </Link>
                     </div>
+                    */}
                 </div>
 
                 <div>

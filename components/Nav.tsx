@@ -13,12 +13,14 @@ export default function Nav() {
 
   useEffect(() => setMounted(true), []);
 
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
   const projectsLabel = mounted && theme === "whimsical" ? "Interests" : "Projects";
 
   const allLinks = [
     { href: "/", label: "Home" },
     { href: "/about", label: "About" },
-    { href: "/projects", label: projectsLabel },
+    // TEMP: Projects hidden while under construction — restore to re-enable
+    // { href: "/projects", label: projectsLabel },
     { href: "/Caleb_Pickens_Resume.pdf", label: "Resume", external: true },
   ];
 
